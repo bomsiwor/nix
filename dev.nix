@@ -21,6 +21,7 @@
     # Neovim
     neovim
     ripgrep
+    wl-clipboard
 
     claude-code
   ];
